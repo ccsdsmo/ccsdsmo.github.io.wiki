@@ -1,4 +1,4 @@
-# Introducing yourself to the subject
+# Introducing yourself to the MO Services and the MAL Framework
 
 Their is a real lot of books to read, most are very dense. This chapter will guide you through the books. 
 
