@@ -1,1 +1,2 @@
-Welcome to the ccsdsmo.github.io wiki!
+# Tutorials
+* [Getting Started](Getting Started)
