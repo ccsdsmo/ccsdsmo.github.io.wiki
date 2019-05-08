@@ -20,7 +20,7 @@ Like for any other part of a mission, the first step is to analyze your mission 
 When the full analysis is done, you can pick the relevant bits from our standards.
 
 ## Examples
-### Example 1: 3 partners, share subset of parameters and packets only
+### Example 1: 3 partners, share subset of parameters
 
 ##### Setting
 Context:
@@ -31,10 +31,23 @@ Members:
 * Agency B has provided the instrument and is interested by the telemetry of the payload
 * Agency C has provded the platform and is interested by the platform telemetry
 
-Constrains:
+Assumptions and constrains:
 * Agency B and C are not operating the satellite but monitor only.
+* The packets and parameters provided by the satellite (and available from Agency A) are known and shared through an XTCE document, offline.
 * Agency C is not allowed to access data from the payload.
 
-#### Implementation
+#### Possible implementation
 
+For Agencies B and C to request or subscribe to parameters, the MO Aggregation Parameter can be used. From all operations, only X and Y are usefull here.
 
+Agency A will implement the provider part, and Agencies B and C the consumer part.
+
+Since Agencies B and C are not allowed to see all parameters, an authentication should be defined. The Login Service is a good candidate to implement this. 
+
+Since we only have 3 Agencies with one service only, there is no use of a Directory Service nor of a Configuration Service.
+
+#### Related operational scenario
+
+Agency A <> Agency B
+1. B: Login to A, get an authid from A
+2. .....
