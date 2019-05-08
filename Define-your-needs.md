@@ -28,8 +28,8 @@ Context:
 
 Members:
 * Agency A is operating the satellite
-* Agency B has provided the instrument and is interested by the telemetry of the payload
-* Agency C has provded the platform and is interested by the platform telemetry
+* Agency B has provided the instrument and is interested by the telemetry and alert of the payload
+* Agency C has provded the platform and is interested by the platform telemetry and its alert
 
 Assumptions and constrains:
 * Agency B and C are not operating the satellite but monitor only.
@@ -38,7 +38,7 @@ Assumptions and constrains:
 
 #### Possible implementation
 
-For Agencies B and C to request or subscribe to parameters, the MO Aggregation Parameter can be used. From all operations, only X and Y are usefull here.
+For Agencies B and C to request or subscribe to parameters, the MO Aggregation can be used. From all operations, only X and Y are usefull here.
 
 Agency A will implement the provider part, and Agencies B and C the consumer part.
 
@@ -50,4 +50,4 @@ Since we only have 3 Agencies with one service only, there is no use of a Direct
 
 Agency A <> Agency B
 1. B: Login to A, get an authid from A
-2. .....
+2. <DEFINE USED SERVICE>
